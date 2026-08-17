@@ -1,0 +1,378 @@
+[
+  {
+    "question": "What is artificial intelligence?",
+    "answer": "Artificial Intelligence is a technology that enables computers and machines to perform tasks that normally require human intelligence."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine Learning is a branch of AI that allows computers to learn patterns from data and make predictions or decisions."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level programming language known for its simple syntax and wide use in AI, data science, automation and software development."
+  },
+  {
+    "question": "What is a chatbot?",
+    "answer": "A chatbot is a software application that communicates with users through text or voice and provides automated responses."
+  },
+  {
+    "question": "What is NLP?",
+    "answer": "Natural Language Processing is a field of AI that enables computers to understand, process and generate human language."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep Learning is a branch of machine learning that uses neural networks with multiple layers to learn complex patterns from data."
+  },
+  {
+    "question": "What is data science?",
+    "answer": "Data Science combines programming, statistics and machine learning to analyze data and extract useful insights."
+  },
+  {
+    "question": "What is computer vision?",
+    "answer": "Computer Vision is a field of AI that enables computers to understand and analyze images and videos."
+  },
+  {
+    "question": "How can I learn AI?",
+    "answer": "You can start by learning Python, mathematics, machine learning concepts, data analysis and practical AI projects."
+  },
+  {
+    "question": "What is supervised learning?",
+    "answer": "Supervised learning is a machine learning approach where a model learns from labeled training data."
+  },
+  {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised learning uses data without labeled answers to discover patterns, groups or structures."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning is a machine learning method where an agent learns by interacting with an environment and receiving rewards or penalties."
+  },
+  {
+    "question": "What is a neural network?",
+    "answer": "A neural network is a computational model inspired by the human brain that uses connected layers of nodes to learn patterns."
+  },
+  {
+    "question": "What is a convolutional neural network?",
+    "answer": "A Convolutional Neural Network, or CNN, is a deep learning model commonly used for image and visual data processing."
+  },
+  {
+    "question": "What is an algorithm?",
+    "answer": "An algorithm is a step-by-step procedure used to solve a problem or perform a specific task."
+  },
+  {
+    "question": "What is a dataset?",
+    "answer": "A dataset is a structured collection of information used for analysis, training machine learning models or testing systems."
+  },
+  {
+    "question": "What is training data?",
+    "answer": "Training data is the data used by a machine learning model to learn patterns and relationships."
+  },
+  {
+    "question": "What is testing data?",
+    "answer": "Testing data is a separate portion of data used to evaluate how well a trained machine learning model performs on unseen examples."
+  },
+  {
+    "question": "What is validation data?",
+    "answer": "Validation data is used during model development to tune parameters and evaluate model performance before final testing."
+  },
+  {
+    "question": "What is overfitting?",
+    "answer": "Overfitting occurs when a machine learning model learns training data too closely and performs poorly on new unseen data."
+  },
+  {
+    "question": "What is underfitting?",
+    "answer": "Underfitting occurs when a model is too simple to learn the important patterns in the training data."
+  },
+  {
+    "question": "What is classification?",
+    "answer": "Classification is a machine learning task that assigns data to predefined categories or classes."
+  },
+  {
+    "question": "What is regression?",
+    "answer": "Regression is a machine learning technique used to predict continuous numerical values."
+  },
+  {
+    "question": "What is clustering?",
+    "answer": "Clustering is an unsupervised learning technique that groups similar data points together."
+  },
+  {
+    "question": "What is feature engineering?",
+    "answer": "Feature engineering is the process of creating, selecting or transforming input features to improve machine learning performance."
+  },
+  {
+    "question": "What is a feature in machine learning?",
+    "answer": "A feature is an individual measurable property or characteristic used as input by a machine learning model."
+  },
+  {
+    "question": "What is model accuracy?",
+    "answer": "Accuracy measures the proportion of correct predictions made by a classification model."
+  },
+  {
+    "question": "What is precision?",
+    "answer": "Precision measures how many of the predictions identified as positive are actually positive."
+  },
+  {
+    "question": "What is recall?",
+    "answer": "Recall measures how many of the actual positive cases are correctly identified by a model."
+  },
+  {
+    "question": "What is F1 score?",
+    "answer": "F1 score is a metric that combines precision and recall using their harmonic mean."
+  },
+  {
+    "question": "What is scikit-learn?",
+    "answer": "Scikit-learn is a popular Python library that provides tools for machine learning, preprocessing, model training and evaluation."
+  },
+  {
+    "question": "What is NumPy?",
+    "answer": "NumPy is a Python library used for numerical computing and efficient operations on arrays and mathematical data."
+  },
+  {
+    "question": "What is Pandas?",
+    "answer": "Pandas is a Python library used for data manipulation, data cleaning, analysis and working with structured datasets."
+  },
+  {
+    "question": "What is TensorFlow?",
+    "answer": "TensorFlow is an open-source machine learning framework commonly used to build and train neural network models."
+  },
+  {
+    "question": "What is Keras?",
+    "answer": "Keras is a high-level deep learning API that makes it easier to build and train neural network models."
+  },
+  {
+    "question": "What is Matplotlib?",
+    "answer": "Matplotlib is a Python library used to create charts, graphs and other data visualizations."
+  },
+  {
+    "question": "What is data preprocessing?",
+    "answer": "Data preprocessing prepares raw data for machine learning by cleaning, transforming and organizing it before model training."
+  },
+  {
+    "question": "Why is data cleaning important?",
+    "answer": "Data cleaning helps remove errors, duplicates, missing values and inconsistencies so that models can learn from better-quality data."
+  },
+  {
+    "question": "What is TF-IDF?",
+    "answer": "TF-IDF is a text representation technique that measures how important words are within a document compared with a collection of documents."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "Cosine similarity measures how similar two text vectors are by comparing the angle between them."
+  },
+  {
+    "question": "How does this FAQ chatbot work?",
+    "answer": "The chatbot preprocesses the user's question, converts it into TF-IDF features, compares it with FAQ questions using cosine similarity and returns the most relevant answer."
+  },
+  {
+    "question": "What is text preprocessing?",
+    "answer": "Text preprocessing involves cleaning and preparing text by operations such as lowercasing, removing unwanted characters and normalizing spaces."
+  },
+  {
+    "question": "What is generative AI?",
+    "answer": "Generative AI refers to AI systems that can create new content such as text, images, audio or code based on learned patterns."
+  },
+  {
+    "question": "What is an AI model?",
+    "answer": "An AI model is a computational system trained on data to recognize patterns and produce predictions, classifications or generated outputs."
+  },
+  {
+    "question": "What is model training?",
+    "answer": "Model training is the process of teaching a machine learning model to learn patterns from training data."
+  },
+  {
+    "question": "What is model evaluation?",
+    "answer": "Model evaluation is the process of measuring how well a machine learning model performs using appropriate evaluation metrics and unseen data."
+  },
+  {
+    "question": "What is an epoch?",
+    "answer": "An epoch is one complete pass through the entire training dataset during the training of a machine learning model."
+  },
+  {
+    "question": "What is a learning rate?",
+    "answer": "The learning rate controls how much a machine learning model changes its parameters during each optimization step."
+  },
+  {
+    "question": "What is an API?",
+    "answer": "An API is an Application Programming Interface that allows different software applications or services to communicate with each other."
+  },
+  {
+    "question": "What is Streamlit?",
+    "answer": "Streamlit is a Python framework that makes it easy to build and deploy interactive data science and machine learning web applications."
+  },
+  {
+    "question": "Why is Python popular for AI?",
+    "answer": "Python is popular for AI because it has simple syntax, a large developer community and many powerful libraries for machine learning, data science and deep learning."
+  },
+  {
+    "question": "What are the applications of AI?",
+    "answer": "AI is used in healthcare, education, finance, cybersecurity, recommendation systems, autonomous systems, computer vision, natural language processing and many other fields."
+  },
+  {
+  "question": "What is artificial general intelligence?",
+  "answer": "Artificial General Intelligence refers to a theoretical AI system capable of performing a wide range of intellectual tasks at a human-like level."
+  },
+  {
+  "question": "What is narrow AI?",
+  "answer": "Narrow AI is designed to perform a specific task or a limited set of related tasks."
+  },
+  {
+  "question": "What is machine learning training?",
+  "answer": "Machine learning training is the process of using data to teach a model to identify patterns and make predictions."
+  },
+  {
+  "question": "What is supervised classification?",
+  "answer": "Supervised classification trains a model using labeled examples so it can assign new observations to known categories."
+  },
+  {
+  "question": "What is binary classification?",
+  "answer": "Binary classification is a machine learning problem where the model predicts one of two possible classes."
+  },
+  {
+  "question": "What is multiclass classification?",
+  "answer": "Multiclass classification is a problem where a model chooses one class from three or more possible categories."
+  },
+  {
+  "question": "What is principal component analysis?",
+  "answer": "Principal Component Analysis, or PCA, is a dimensionality reduction technique that transforms data into a smaller set of important components."
+  },
+  {
+  "question": "What is normalization?",
+  "answer": "Normalization is a preprocessing technique that scales numerical data to a common range."
+  },
+  {
+  "question": "What is missing data?",
+  "answer": "Missing data occurs when some values are not available or recorded in a dataset."
+  },
+  {
+  "question": "How can missing values be handled?",
+  "answer": "Missing values can be handled by removing affected records or using techniques such as mean, median, mode or model-based imputation."
+  },
+  {
+  "question": "What is cross validation?",
+  "answer": "Cross validation evaluates a machine learning model by dividing data into multiple parts and training and testing across different splits."
+  },
+  {
+  "question": "What is a confusion matrix?",
+  "answer": "A confusion matrix is a table used to evaluate classification predictions by showing true positives, true negatives, false positives and false negatives."
+  },
+  {
+  "question": "What is a false positive?",
+  "answer": "A false positive occurs when a model incorrectly predicts a positive class for an example that is actually negative."
+  },
+  {
+  "question": "What is a false negative?",
+  "answer": "A false negative occurs when a model incorrectly predicts a negative class for an example that is actually positive."
+  },
+  {
+  "question": "What is an activation function?",
+  "answer": "An activation function determines the output of a neural network node and helps neural networks learn complex relationships."
+  },
+  {
+  "question": "What is a loss function?",
+  "answer": "A loss function measures the difference between a model's predictions and the expected results."
+  },
+  {
+  "question": "What is an optimizer?",
+  "answer": "An optimizer adjusts model parameters during training to reduce the loss function."
+  },
+  {
+  "question": "What is gradient descent?",
+  "answer": "Gradient descent is an optimization algorithm that updates model parameters in a direction that reduces the loss."
+  },
+  {
+  "question": "What is backpropagation?",
+  "answer": "Backpropagation calculates how errors contribute to neural network predictions and uses those calculations to update model parameters."
+  },
+  {
+  "question": "What is a hyperparameter?",
+  "answer": "A hyperparameter is a setting chosen before or during model training, such as learning rate, batch size or number of epochs."
+  },
+  {
+  "question": "What is batch size?",
+  "answer": "Batch size is the number of training examples processed together during one training step."
+  },
+  {
+  "question": "What is transfer learning?",
+  "answer": "Transfer learning uses knowledge learned by an existing model on one task as a starting point for another related task."
+  },
+  {
+  "question": "What is image classification?",
+  "answer": "Image classification is a computer vision task where an image is assigned to one or more predefined categories."
+  },
+  {
+  "question": "What is object detection?",
+  "answer": "Object detection identifies objects in an image or video and determines their locations."
+  },
+  {
+  "question": "What is image segmentation?",
+  "answer": "Image segmentation divides an image into meaningful regions or pixels belonging to different objects or classes."
+  },
+  {
+  "question": "What is OCR?",
+  "answer": "Optical Character Recognition is a technology that converts text contained in images or scanned documents into machine-readable text."
+  },
+  {
+  "question": "What is sentiment analysis?",
+  "answer": "Sentiment analysis uses natural language processing to identify the emotional tone or opinion expressed in text."
+  },
+  {
+  "question": "What is text classification?",
+  "answer": "Text classification automatically assigns text documents to predefined categories based on their content."
+  },
+  {
+  "question": "What are stop words?",
+  "answer": "Stop words are common words that may be removed during text preprocessing because they often contribute limited information for certain tasks."
+  },
+  {
+  "question": "What is stemming?",
+  "answer": "Stemming reduces words to a simpler root-like form by removing prefixes or suffixes."
+  },
+  {
+  "question": "What is an embedding?",
+  "answer": "An embedding represents words, sentences or other data as numerical vectors that capture useful relationships."
+  },
+  {
+  "question": "What is RAG?",
+  "answer": "Retrieval-Augmented Generation combines information retrieval with language generation so an AI system can use relevant external information when producing answers."
+  },
+  {
+  "question": "What is prompt engineering?",
+  "answer": "Prompt engineering is the process of designing effective instructions or prompts to guide an AI model toward useful outputs."
+  },
+  {
+  "question": "What is an AI agent?",
+  "answer": "An AI agent is a software system that can perceive information, make decisions and perform actions to achieve a goal."
+  },
+  {
+  "question": "What is generative AI used for?",
+  "answer": "Generative AI can be used for writing, summarization, coding, image generation, content creation, question answering and many other tasks."
+  },
+  {
+  "question": "What is ethical AI?",
+  "answer": "Ethical AI focuses on developing and using AI systems responsibly, fairly, safely and transparently."
+  },
+  {
+  "question": "What is AI bias?",
+  "answer": "AI bias occurs when an AI system produces systematically unfair or inaccurate outcomes due to biases in data, design or implementation."
+  },
+  {
+  "question": "What is automation?",
+  "answer": "Automation uses technology to perform tasks with reduced manual intervention."
+  },
+  {
+  "question": "What is predictive analytics?",
+  "answer": "Predictive analytics uses historical data, statistics and machine learning to estimate future outcomes."
+  },
+  {
+  "question": "What is data visualization?",
+  "answer": "Data visualization presents information using charts, graphs and other visual formats to make patterns and trends easier to understand."
+  },
+  {
+  "question": "What is an IDE?",
+  "answer": "An Integrated Development Environment is software that provides tools for writing, running, debugging and managing code."
+  },
+  {
+  "question": "What is Streamlit used for?",
+  "answer": "Streamlit is commonly used to turn Python data science and machine learning scripts into interactive web applications."
+}
+]
